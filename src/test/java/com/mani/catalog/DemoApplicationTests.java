@@ -7,7 +7,7 @@ import org.junit.jupiter.api.Disabled;
 @Disabled // This tells Maven to skip this test
 
 
-@SpringBootTest
+@SpringBootTest(webEnvironment = SpringBootTest.WebEnvironment.NONE)
 class DemoApplicationTests {
 
 	@Test
